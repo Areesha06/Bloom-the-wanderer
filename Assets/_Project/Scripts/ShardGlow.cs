@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
 
-public class LightPulse : MonoBehaviour
+public class ShardGlow : MonoBehaviour
 {
     public float minIntensity = 1.8f;
     public float maxIntensity = 3.2f;
