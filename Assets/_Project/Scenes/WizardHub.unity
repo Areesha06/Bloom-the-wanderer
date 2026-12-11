@@ -7309,6 +7309,7 @@ MonoBehaviour:
   promptText: {fileID: 1360046611}
   player: {fileID: 616841149}
   codePanelOpen: 0
+  menuOpen: 0
 --- !u!114 &622932508
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -36680,7 +36681,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7497701246053461781, guid: 090fd8ef3ec89874f97d6dd0f86353b2, type: 3}
-  m_Color: {r: 0.509434, g: 0.4719473, b: 0.4719473, a: 1}
+  m_Color: {r: 0.37423983, g: 1, b: 0.34528297, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -36698,8 +36699,8 @@ Transform:
   m_GameObject: {fileID: 2144034805}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 30.04, y: -20.28, z: 0}
-  m_LocalScale: {x: 5, y: 6, z: 1}
+  m_LocalPosition: {x: 30.09, y: -19.48, z: 0}
+  m_LocalScale: {x: 5.7795, y: 6.2269454, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1461229070}
@@ -36748,7 +36749,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.5, y: 0.25}
+  m_Size: {x: 0.35, y: 0.2}
   m_EdgeRadius: 0
 --- !u!1 &2145098912
 GameObject:

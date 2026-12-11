@@ -23,10 +23,11 @@ public class GameUI : MonoBehaviour
     public PlayerController player;
 
     [HideInInspector] public bool codePanelOpen;
+    [HideInInspector] public bool menuOpen;
     public int LastChangeFrame { get; private set; } = -1;
 
     public bool IsAnyPanelOpen =>
-        cluePanel.activeSelf || inventoryPanel.activeSelf || codePanelOpen;
+        cluePanel.activeSelf || inventoryPanel.activeSelf || codePanelOpen || menuOpen;
 
     void Awake() { Instance = this; }
 
