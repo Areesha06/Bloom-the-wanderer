@@ -24,6 +24,7 @@ public class DarkRoomLighting : MonoBehaviour
             if (Inventory.Instance.redShards > 0)
             {
                 shardLight.enabled = !shardLight.enabled;
+                AudioManager.PlaySfx(Sfx.Light);
             }
         }
     }

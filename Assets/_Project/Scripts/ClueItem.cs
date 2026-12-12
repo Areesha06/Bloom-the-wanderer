@@ -9,6 +9,7 @@ public class ClueItem : Interactable
 
     public override void Interact()
     {
+        AudioManager.PlaySfx(Sfx.Clue);
         bool isNew = Inventory.Instance.AddClue(clueTitle, clueBody);
         GameUI.Instance.ShowClue(clueTitle, clueBody);
         if (isNew) GameUI.Instance.ShowMessage("Clue added to inventory");

@@ -12,6 +12,7 @@ public class Cobweb : MonoBehaviour
 
     public void TakeDamage(int amount)
     {
+        AudioManager.PlaySfx(Sfx.Cobweb);
         health -= amount;
         if (health <= 0)
         {

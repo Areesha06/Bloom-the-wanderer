@@ -80,6 +80,7 @@ public class GameUI : MonoBehaviour
 
     void OpenInventory()
     {
+        AudioManager.PlaySfx(Sfx.InventoryOpen);
         inventoryPanel.SetActive(true);
         inventoryText.text = Inventory.Instance.BuildSummary();
         LayoutRebuilder.ForceRebuildLayoutImmediate(inventoryText.rectTransform);

@@ -20,6 +20,7 @@ public class PressurePlate : MonoBehaviour
         if (other.gameObject == requiredObject)
         {
             isPressed = true;
+            AudioManager.PlaySfx(Sfx.Plate);
             spriteRenderer.color = Color.green;
         }
     }

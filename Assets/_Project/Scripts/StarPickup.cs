@@ -8,6 +8,7 @@ public class StarPickup : Interactable
     {
         Inventory.Instance.hasStar = true;
         GameUI.Instance.ShowMessage("You captured a star!");
+        AudioManager.PlaySfx(Sfx.Pickup);
         Destroy(gameObject);
     }
 }

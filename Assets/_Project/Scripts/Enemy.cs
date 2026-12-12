@@ -43,6 +43,7 @@ public class Enemy : MonoBehaviour
         Vector3 spawnPos = transform.position + new Vector3(0.8f * dir, 0f, 0f);
         Projectile p = Instantiate(projectilePrefab, spawnPos, Quaternion.identity);
         p.Launch(new Vector2(dir, 0f));
+        AudioManager.PlaySfx(Sfx.EnemyShoot);
     }
 
     public void TakeDamage(int amount)
@@ -51,9 +52,11 @@ public class Enemy : MonoBehaviour
         StopAllCoroutines();
         if (health <= 0)
         {
+            AudioManager.PlaySfx(Sfx.EnemyDie);
             Destroy(gameObject);
             return;
         }
+        AudioManager.PlaySfx(Sfx.EnemyHit);
         StartCoroutine(HitFlash());
     }
 

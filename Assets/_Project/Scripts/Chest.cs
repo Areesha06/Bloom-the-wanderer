@@ -75,6 +75,7 @@ public class Chest : Interactable
         if (entered == correctCode)
         {
             unlocked = true;
+            AudioManager.PlaySfx(Sfx.ChestOpen);
             GetComponent<SpriteRenderer>().color = openedColor;
             Inventory.Instance.redShards++;
             GameUI.Instance.ShowMessage("The chest opened! Red shard collected!");
@@ -82,6 +83,7 @@ public class Chest : Interactable
         }
         else
         {
+            AudioManager.PlaySfx(Sfx.WrongCode);
             feedback = "<color=#ff5555>Wrong code. Try again.</color>";
             entered = "";
             Refresh();

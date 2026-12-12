@@ -96,6 +96,7 @@ public class TelescopeView : MonoBehaviour
             starDistance <= selectionDistance)
         {
             found = true;
+            AudioManager.PlaySfx(Sfx.Solved);
             roomStar.SetActive(true);
 
             Debug.Log("Star found!");

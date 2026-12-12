@@ -32,6 +32,7 @@ public class PlayerHealth : MonoBehaviour
         if (invincible) return;
 
         CurrentHealth = Mathf.Max(0, CurrentHealth - amount);
+        AudioManager.PlaySfx(Sfx.Hurt);
         UpdateBar();
 
         if (CurrentHealth <= 0)
@@ -57,6 +58,7 @@ public class PlayerHealth : MonoBehaviour
 
     public void Respawn()
     {
+        AudioManager.PlaySfx(Sfx.Respawn);
         StopAllCoroutines();
         invincible = false;
         if (sr != null) sr.enabled = true;

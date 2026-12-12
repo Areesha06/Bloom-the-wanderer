@@ -22,6 +22,7 @@ public class SealPickup : Interactable
         }
         Inventory.Instance.hasSeal = true;
         GameUI.Instance.ShowMessage("You found the royal seal!");
+        AudioManager.PlaySfx(Sfx.Pickup);
         Destroy(gameObject);
     }
 }

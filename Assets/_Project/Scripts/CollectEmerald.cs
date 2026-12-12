@@ -7,6 +7,7 @@ public class CollectEmerald : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             Inventory.Instance.hasEmerald = true;
+            AudioManager.PlaySfx(Sfx.Pickup);
             Destroy(gameObject);
         }
     }

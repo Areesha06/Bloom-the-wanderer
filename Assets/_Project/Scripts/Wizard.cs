@@ -12,6 +12,7 @@ public class Wizard : Interactable
 
     public override void Interact()
     {
+        AudioManager.PlaySfx(Sfx.Wizard);
         Inventory inv = Inventory.Instance;
         GameUI ui = GameUI.Instance;
 
@@ -45,6 +46,7 @@ public class Wizard : Interactable
         if (inv.gaveEmerald && inv.gaveStar && inv.gaveSeal)
         {
             rewarded = true;
+            AudioManager.PlaySfx(Sfx.Solved);
             inv.blueShards += blueShardsReward;
             inv.healthPotions += 1;
             ui.ShowClue("The Wizard",

@@ -13,6 +13,11 @@ public class CameraFollow : MonoBehaviour
 
     private Vector3 velocity;
 
+    void Start()
+    {
+        SnapToTarget();
+    }
+
     void LateUpdate()
     {
         if (target == null) return;

@@ -46,6 +46,7 @@ public class StarRoomPuzzle : MonoBehaviour
             Inventory.Instance.redShards > 0)
         {
             solved = true;
+            AudioManager.PlaySfx(Sfx.Solved);
             telescope.color = Color.green;
 
             if (GameUI.Instance != null)

@@ -39,5 +39,6 @@ public class PlayerShooter : MonoBehaviour
         Projectile p = Instantiate(projectilePrefab, spawnPos, Quaternion.identity);
         p.Launch(new Vector2(dir, 0f));
         if (anim != null) anim.PlayAttack();
+        AudioManager.PlaySfx(Sfx.Blast);
     }
 }

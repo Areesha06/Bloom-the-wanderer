@@ -32,6 +32,7 @@ public class RoomDoor : Interactable
         PlayerController pc = FindFirstObjectByType<PlayerController>();
         if (pc == null) return;
 
+        AudioManager.PlaySfx(Sfx.Door);
         pc.transform.position = destination.position;
 
         Rigidbody2D rb = pc.GetComponent<Rigidbody2D>();

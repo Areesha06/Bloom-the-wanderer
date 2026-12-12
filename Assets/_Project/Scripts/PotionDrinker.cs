@@ -25,6 +25,7 @@ public class PotionDrinker : MonoBehaviour
 
         inv.healthPotions--;
         health.Heal(healAmount);
+        AudioManager.PlaySfx(Sfx.Potion);
         GameUI.Instance.ShowMessage("You drank the health potion!");
     }
 }
