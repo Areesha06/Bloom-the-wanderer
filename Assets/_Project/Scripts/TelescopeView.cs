@@ -113,13 +113,15 @@ public class TelescopeView : MonoBehaviour
     {
         viewing = true;
         telescopePanel.SetActive(true);
-        playerMovement.enabled = false;
+        GameUI.Instance.codePanelOpen = true;
+        GameUI.Instance.MarkChange();
     }
 
     void CloseTelescope()
     {
         viewing = false;
         telescopePanel.SetActive(false);
-        playerMovement.enabled = true;
+        GameUI.Instance.codePanelOpen = false;
+        GameUI.Instance.MarkChange();
     }
 }
