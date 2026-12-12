@@ -9682,7 +9682,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 40
   m_MaskInteraction: 0
   m_Sprite: {fileID: 465551391, guid: 76029572e9b812b40a6b342707a37420, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -10755,37 +10755,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!1 &463908738
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 463908739}
-  m_Layer: 0
-  m_Name: WizardHubRoom
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &463908739
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 463908738}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -198.2, y: 116.1, z: 0}
-  m_LocalScale: {x: 5.436156, y: 3.911603, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &480105844
 GameObject:
   m_ObjectHideFlags: 0
@@ -27545,11 +27514,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3004740065472516259, guid: ba83de2a185472149a3d06a20a48001c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 43.1
+      value: 43.08
       objectReference: {fileID: 0}
     - target: {fileID: 3004740065472516259, guid: ba83de2a185472149a3d06a20a48001c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.7
+      value: -0.94
       objectReference: {fileID: 0}
     - target: {fileID: 3004740065472516259, guid: ba83de2a185472149a3d06a20a48001c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -27594,6 +27563,10 @@ PrefabInstance:
     - target: {fileID: 7510865808123779775, guid: ba83de2a185472149a3d06a20a48001c, type: 3}
       propertyPath: m_Color.r
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7510865808123779775, guid: ba83de2a185472149a3d06a20a48001c, type: 3}
+      propertyPath: m_SortingOrder
+      value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 8965543716551555112, guid: ba83de2a185472149a3d06a20a48001c, type: 3}
       propertyPath: m_Name
@@ -51714,7 +51687,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 40
   m_MaskInteraction: 0
   m_Sprite: {fileID: 465551391, guid: 76029572e9b812b40a6b342707a37420, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -52048,7 +52021,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 40
   m_MaskInteraction: 0
   m_Sprite: {fileID: 465551391, guid: 76029572e9b812b40a6b342707a37420, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -57428,4 +57401,3 @@ SceneRoots:
   - {fileID: 1191100886}
   - {fileID: 1270637022}
   - {fileID: 1953309745}
-  - {fileID: 463908739}
