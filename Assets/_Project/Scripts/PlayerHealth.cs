@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 using System.Collections;
 
 public class PlayerHealth : MonoBehaviour
@@ -8,6 +9,9 @@ public class PlayerHealth : MonoBehaviour
     public Transform respawnPoint;
     public CameraFollow cam;
     public HealthBar healthBar;
+    public int maxLives = 3;
+    public Image[] hearts;
+    public int Lives { get; private set; }    
 
     public int CurrentHealth { get; private set; }
 
@@ -20,11 +24,13 @@ public class PlayerHealth : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         sr = GetComponentInChildren<SpriteRenderer>();
         CurrentHealth = maxHealth;
+        Lives = maxLives;
     }
 
     void Start()
     {
         UpdateBar();
+        UpdateLives();
     }
 
     public void TakeDamage(int amount)
@@ -58,6 +64,15 @@ public class PlayerHealth : MonoBehaviour
 
     public void Respawn()
     {
+        Lives--;
+        UpdateLives();
+
+        if (Lives <= 0)
+        {
+            if (PauseMenu.Instance != null) PauseMenu.Instance.ShowDefeat();
+            return;
+        }
+
         AudioManager.PlaySfx(Sfx.Respawn);
         StopAllCoroutines();
         invincible = false;
@@ -91,5 +106,10 @@ public class PlayerHealth : MonoBehaviour
     void UpdateBar()
     {
         if (healthBar != null) healthBar.SetHealth(CurrentHealth, maxHealth);
+    }
+    void UpdateLives()
+    {
+        for (int i = 0; i < hearts.Length; i++)
+            if (hearts[i] != null) hearts[i].enabled = i < Lives;
     }
 }
