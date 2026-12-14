@@ -41,7 +41,7 @@ public class StorySceneManager : MonoBehaviour
     {
         Keyboard keyboard = Keyboard.current;
         if (keyboard != null &&
-            (keyboard.spaceKey.wasPressedThisFrame || keyboard.enterKey.wasPressedThisFrame))
+            (keyboard.spaceKey.wasPressedThisFrame || keyboard.enterKey.wasPressedThisFrame) || (Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame))
         {
             OnNextClicked();
         }

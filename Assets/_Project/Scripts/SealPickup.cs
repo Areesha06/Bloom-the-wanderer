@@ -1,10 +1,9 @@
 using UnityEngine;
 
-public class SealPickup : Interactable
+public class SealPickup : MonoBehaviour
 {
     public GameObject[] mustBeCleared;
-
-    void Reset() { prompt = "Press E to take the seal"; }
+    private float nextMessage;
 
     bool AllCleared()
     {
@@ -13,13 +12,20 @@ public class SealPickup : Interactable
         return true;
     }
 
-    public override void Interact()
+    void OnTriggerStay2D(Collider2D other)
     {
+        if (!other.CompareTag("Player")) return;
+
         if (!AllCleared())
         {
-            GameUI.Instance.ShowMessage("The seal is buried under webs and spiders!");
+            if (Time.time >= nextMessage)
+            {
+                nextMessage = Time.time + 3f;
+                GameUI.Instance.ShowMessage("The seal is buried under webs and spiders!");
+            }
             return;
         }
+
         Inventory.Instance.hasSeal = true;
         GameUI.Instance.ShowMessage("You found the royal seal!");
         AudioManager.PlaySfx(Sfx.Pickup);

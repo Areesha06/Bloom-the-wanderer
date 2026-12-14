@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class HeartShard : MonoBehaviour
 {
@@ -8,8 +7,6 @@ public class HeartShard : MonoBehaviour
     public float floatHeight = 0.2f;
 
     private Vector3 startPosition;
-    private bool playerInRange = false;
-    private GameObject playerObj;
 
     void Start()
     {
@@ -18,42 +15,21 @@ public class HeartShard : MonoBehaviour
 
     void Update()
     {
-        //floating motion
+        // floating motion
         float newY = startPosition.y + Mathf.Sin(Time.time * floatSpeed) * floatHeight;
         transform.position = new Vector3(startPosition.x, newY, startPosition.z);
-
-        Keyboard keyboard = Keyboard.current;
-        if (playerInRange && keyboard != null && keyboard.eKey.wasPressedThisFrame)
-        {
-            Equip();
-        }
     }
 
     void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Player"))
-        {
-            playerInRange = true;
-            playerObj = collision.gameObject;
-        }
-    }
+        if (!collision.CompareTag("Player")) return;
 
-    void OnTriggerExit2D(Collider2D collision)
-    {
-        if (collision.CompareTag("Player"))
-        {
-            playerInRange = false;
-            playerObj = null;
-        }
-    }
+        collision.gameObject.SendMessage("EquipHeartShard", SendMessageOptions.DontRequireReceiver);
 
-    void Equip()
-    {
-        if (playerObj != null)
-        {
+        if (Inventory.Instance != null) Inventory.Instance.hasHeartShard = true;
+        if (GameUI.Instance != null) GameUI.Instance.ShowMessage("You found Rose's heart shard!");
+        AudioManager.PlaySfx(Sfx.Pickup);
 
-            playerObj.SendMessage("EquipHeartShard", SendMessageOptions.DontRequireReceiver);
-        }
         Destroy(gameObject);
     }
 }

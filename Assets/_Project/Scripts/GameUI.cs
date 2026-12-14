@@ -104,16 +104,16 @@ public class GameUI : MonoBehaviour
         hint = "";
     }
 
-    public void ShowMessage(string msg)
+    public void ShowMessage(string msg, float seconds = 2.5f)
     {
         StopAllCoroutines();
-        StartCoroutine(MessageRoutine(msg));
+        StartCoroutine(MessageRoutine(msg, seconds));
     }
 
-    IEnumerator MessageRoutine(string msg)
+    IEnumerator MessageRoutine(string msg, float seconds)
     {
         messageText.text = msg;
-        yield return new WaitForSeconds(2.5f);
+        yield return new WaitForSeconds(seconds);
         messageText.text = "";
     }
 }

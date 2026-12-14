@@ -13,6 +13,7 @@ public class Inventory : MonoBehaviour
     public bool hasEmerald;
     public bool hasStar;
     public bool hasSeal;
+    public bool hasHeartShard;
 
     public bool gaveEmerald;
     public bool gaveStar;
@@ -46,7 +47,8 @@ public class Inventory : MonoBehaviour
         sb.AppendLine("<b>Potion items</b>");
         sb.AppendLine("Emerald: " + Status(hasEmerald, gaveEmerald));
         sb.AppendLine("Star: " + Status(hasStar, gaveStar));
-        sb.AppendLine("Seal: " + Status(hasSeal, gaveSeal) + "\n");
+        sb.AppendLine("Seal: " + Status(hasSeal, gaveSeal)+ "\n");
+        sb.AppendLine("Heart shard: " + (hasHeartShard ? "collected" : "not found") + "\n");
         sb.AppendLine("<b>Clues</b>");
         if (clueTitles.Count == 0) sb.AppendLine("(none yet)");
         for (int i = 0; i < clueTitles.Count; i++)
