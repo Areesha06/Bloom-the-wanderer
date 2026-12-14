@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: f4ebf85d6baafd143a3f08f5eef91759
+guid: 19b075ddc0277cc43800256e27b14418
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6793503152286217392
-    second: download-3_0
+      213: 410531956936783000
+    second: PaperUiPanelEdit2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: download-3_0
+      name: PaperUiPanelEdit2_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 514
-        height: 694
+        width: 143
+        height: 137
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 05bcb7360e0a8b1a0800000000000000
-      internalID: -6793503152286217392
+      spriteID: 894b926c3a082b500800000000000000
+      internalID: 410531956936783000
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      download-3_0: -6793503152286217392
+      PaperUiPanelEdit2_0: 410531956936783000
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

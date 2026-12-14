@@ -8,6 +8,7 @@ public class Chest : Interactable
     public GameObject codePanel;
     public TMP_Text codeText;
     public Color openedColor = new Color(1f, 0.85f, 0.2f);
+    public Sprite openSprite;
 
     private string entered = "";
     private string feedback = "";
@@ -76,7 +77,16 @@ public class Chest : Interactable
         {
             unlocked = true;
             AudioManager.PlaySfx(Sfx.ChestOpen);
-            GetComponent<SpriteRenderer>().color = openedColor;
+            SpriteRenderer sr = GetComponent<SpriteRenderer>();
+            if (openSprite != null)
+            {
+                sr.sprite = openSprite;
+                sr.color = Color.white;
+            }
+            else
+            {
+                sr.color = openedColor;
+            }
             Inventory.Instance.redShards++;
             GameUI.Instance.ShowMessage("The chest opened! Red shard collected!");
             Close();
