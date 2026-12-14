@@ -6685,7 +6685,6 @@ GameObject:
   - component: {fileID: 87293755}
   - component: {fileID: 87293761}
   - component: {fileID: 87293760}
-  - component: {fileID: 87293759}
   - component: {fileID: 87293758}
   - component: {fileID: 87293757}
   - component: {fileID: 87293756}
@@ -6760,25 +6759,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
   damage: 1
---- !u!114 &87293759
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 87293754}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c3dfb1d8d4467704f854dad3ab628dd6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpiderChase
-  player: {fileID: 616841148}
-  mazeWalls:
-    serializedVersion: 2
-    m_Bits: 128
-  speed: 2.5
-  chaseRange: 4
-  touchDistance: 0.6
 --- !u!61 &87293760
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -30858,7 +30838,6 @@ GameObject:
   - component: {fileID: 523198548}
   - component: {fileID: 523198554}
   - component: {fileID: 523198553}
-  - component: {fileID: 523198552}
   - component: {fileID: 523198551}
   - component: {fileID: 523198550}
   - component: {fileID: 523198549}
@@ -30933,25 +30912,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
   damage: 1
---- !u!114 &523198552
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 523198547}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c3dfb1d8d4467704f854dad3ab628dd6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpiderChase
-  player: {fileID: 616841148}
-  mazeWalls:
-    serializedVersion: 2
-    m_Bits: 128
-  speed: 2.5
-  chaseRange: 4
-  touchDistance: 0.6
 --- !u!61 &523198553
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -44586,7 +44546,6 @@ GameObject:
   - component: {fileID: 872999699}
   - component: {fileID: 872999705}
   - component: {fileID: 872999704}
-  - component: {fileID: 872999703}
   - component: {fileID: 872999702}
   - component: {fileID: 872999701}
   - component: {fileID: 872999700}
@@ -44661,25 +44620,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
   damage: 1
---- !u!114 &872999703
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 872999698}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c3dfb1d8d4467704f854dad3ab628dd6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpiderChase
-  player: {fileID: 616841148}
-  mazeWalls:
-    serializedVersion: 2
-    m_Bits: 128
-  speed: 2.5
-  chaseRange: 4
-  touchDistance: 0.6
 --- !u!61 &872999704
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -44934,7 +44874,6 @@ GameObject:
   - component: {fileID: 887133628}
   - component: {fileID: 887133627}
   - component: {fileID: 887133625}
-  - component: {fileID: 887133630}
   - component: {fileID: 887133631}
   - component: {fileID: 887133632}
   - component: {fileID: 887133633}
@@ -45065,25 +45004,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1525426742}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &887133630
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 887133624}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c3dfb1d8d4467704f854dad3ab628dd6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpiderChase
-  player: {fileID: 616841148}
-  mazeWalls:
-    serializedVersion: 2
-    m_Bits: 128
-  speed: 2.5
-  chaseRange: 4
-  touchDistance: 0.6
 --- !u!114 &887133631
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -92074,7 +91994,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1525426742}
-  - component: {fileID: 1525426743}
   m_Layer: 0
   m_Name: MazeGenerator
   m_TagString: Untagged
@@ -92108,21 +92027,6 @@ Transform:
   - {fileID: 2119128693}
   m_Father: {fileID: 1080954472}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1525426743
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1525426741}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fb543d3bc83b8354a8f14f66ea997525, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GeneratMaze
-  roomPrefab: {fileID: 2572226470103512916, guid: 273be14726bfa2e48b81fc767924b629, type: 3}
-  numX: 15
-  numY: 7
 --- !u!1 &1534125186
 GameObject:
   m_ObjectHideFlags: 0
@@ -99310,7 +99214,6 @@ GameObject:
   - component: {fileID: 1812743868}
   - component: {fileID: 1812743874}
   - component: {fileID: 1812743873}
-  - component: {fileID: 1812743872}
   - component: {fileID: 1812743871}
   - component: {fileID: 1812743870}
   - component: {fileID: 1812743869}
@@ -99385,25 +99288,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
   damage: 1
---- !u!114 &1812743872
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1812743867}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c3dfb1d8d4467704f854dad3ab628dd6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpiderChase
-  player: {fileID: 616841148}
-  mazeWalls:
-    serializedVersion: 2
-    m_Bits: 128
-  speed: 2.5
-  chaseRange: 4
-  touchDistance: 0.6
 --- !u!61 &1812743873
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -109405,7 +109289,6 @@ GameObject:
   - component: {fileID: 1861281756}
   - component: {fileID: 1861281762}
   - component: {fileID: 1861281761}
-  - component: {fileID: 1861281760}
   - component: {fileID: 1861281759}
   - component: {fileID: 1861281758}
   - component: {fileID: 1861281757}
@@ -109480,25 +109363,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
   damage: 1
---- !u!114 &1861281760
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1861281755}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c3dfb1d8d4467704f854dad3ab628dd6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpiderChase
-  player: {fileID: 616841148}
-  mazeWalls:
-    serializedVersion: 2
-    m_Bits: 128
-  speed: 2.5
-  chaseRange: 4
-  touchDistance: 0.6
 --- !u!61 &1861281761
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -110289,7 +110153,6 @@ GameObject:
   - component: {fileID: 1940232687}
   - component: {fileID: 1940232693}
   - component: {fileID: 1940232692}
-  - component: {fileID: 1940232691}
   - component: {fileID: 1940232690}
   - component: {fileID: 1940232689}
   - component: {fileID: 1940232688}
@@ -110364,25 +110227,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
   damage: 1
---- !u!114 &1940232691
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1940232686}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c3dfb1d8d4467704f854dad3ab628dd6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpiderChase
-  player: {fileID: 616841148}
-  mazeWalls:
-    serializedVersion: 2
-    m_Bits: 128
-  speed: 2.5
-  chaseRange: 4
-  touchDistance: 0.6
 --- !u!61 &1940232692
 BoxCollider2D:
   m_ObjectHideFlags: 0
