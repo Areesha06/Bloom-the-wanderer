@@ -6,6 +6,7 @@ using Unity.Services.Core;
 using Unity.Services.Core.Analytics;
 using UnityEngine.UnityConsent;
 
+//this was taken from the unity learn analytics setup course ms showed us
 
 public class UGS_Analytics : MonoBehaviour
 {
