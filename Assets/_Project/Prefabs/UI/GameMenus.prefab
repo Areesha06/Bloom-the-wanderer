@@ -2575,7 +2575,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1196797844488048298, guid: c61b6fb6c49ea174e921f1bee04924bf, type: 3}
       propertyPath: m_text
-      value: Controls
+      value: How to Play
       objectReference: {fileID: 0}
     - target: {fileID: 1388660694709392821, guid: c61b6fb6c49ea174e921f1bee04924bf, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size

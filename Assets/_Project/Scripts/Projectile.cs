@@ -7,38 +7,25 @@ public class Projectile : MonoBehaviour
     public bool damagesPlayer = false;
     public float lifetime = 3f;
     public LayerMask groundLayer;
-
     private Rigidbody2D rb;
 
     void Awake()
-    {
-        rb = GetComponent<Rigidbody2D>();
-    }
-
+    {rb = GetComponent<Rigidbody2D>();}
     void Start()
-    {
-        Destroy(gameObject, lifetime);
-    }
-
+    {Destroy(gameObject, lifetime);}
     public void Launch(Vector2 direction)
-    {
-        rb.linearVelocity = direction.normalized * speed;
-    }
-
+    {rb.linearVelocity = direction.normalized*speed;}
     void OnTriggerEnter2D(Collider2D other)
     {
         if ((groundLayer.value & (1 << other.gameObject.layer)) != 0)
-        {
-            Destroy(gameObject);
+        {Destroy(gameObject);
             return;
         }
-
         if (damagesPlayer)
         {
             PlayerHealth ph = other.GetComponent<PlayerHealth>();
             if (ph != null)
-            {
-                ph.TakeDamage(damage);
+            {ph.TakeDamage(damage);
                 Destroy(gameObject);
             }
         }
@@ -51,14 +38,11 @@ public class Projectile : MonoBehaviour
                 Destroy(gameObject);
                 return;
             }
-
             Cobweb web = other.GetComponent<Cobweb>();
             if (web != null)
-            {
-                web.TakeDamage(damage);
+            {web.TakeDamage(damage);
                 Destroy(gameObject);
             }
-
             string hitName = other.gameObject.name.ToLower();
             if (other.CompareTag("Enemy") || hitName.Contains("SkullGoon") || hitName.Contains("BossShield") || hitName.Contains("BossKing") || hitName.Contains("king"))
             {

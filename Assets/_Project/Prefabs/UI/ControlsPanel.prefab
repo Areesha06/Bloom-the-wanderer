@@ -346,17 +346,17 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Move:  A / D  or  Left / Right
 
-    Jump:  Space, W or Up
+    Jump:  W or Up
 
-    Interact,
-    read, talk:  E
+    Interact, read,
+    talk:  E
 
     Inventory:  I
 
     Blast attack:  Ctrl
 
-    Shard light /
-    mirror:  F
+    Shard light / mirror: 
+    F
 
     Health potion:  H
 
@@ -364,8 +364,8 @@ MonoBehaviour:
 
 
 
-    Goal: find the glass
-    shards and bring Rose back!'
+    Goal: find the glass shards
+    and bring Rose back!'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
