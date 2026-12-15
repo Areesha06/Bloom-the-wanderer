@@ -6149,6 +6149,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8300000, guid: 971bd3f448aebec428da6db88bca7a2d, type: 3}
     - target: {fileID: 7832255376530219160, guid: af362f2cbe1d4a9409b31dd152199a2b, type: 3}
+      propertyPath: sfxList.Array.data[6].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: 36d57cb9d77bb5d4f84514a4baa31bed, type: 3}
+    - target: {fileID: 7832255376530219160, guid: af362f2cbe1d4a9409b31dd152199a2b, type: 3}
+      propertyPath: sfxList.Array.data[7].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: 36d57cb9d77bb5d4f84514a4baa31bed, type: 3}
+    - target: {fileID: 7832255376530219160, guid: af362f2cbe1d4a9409b31dd152199a2b, type: 3}
       propertyPath: sfxList.Array.data[8].clip
       value: 
       objectReference: {fileID: 8300000, guid: c14b1c56aade25e4b958db9f3d4f24d4, type: 3}
@@ -6226,6 +6234,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7832255376530219160, guid: af362f2cbe1d4a9409b31dd152199a2b, type: 3}
       propertyPath: sfxList.Array.data[5].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7832255376530219160, guid: af362f2cbe1d4a9409b31dd152199a2b, type: 3}
+      propertyPath: sfxList.Array.data[6].volume
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7832255376530219160, guid: af362f2cbe1d4a9409b31dd152199a2b, type: 3}

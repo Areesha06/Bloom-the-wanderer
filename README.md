@@ -49,7 +49,7 @@ We sincerely thank all of the following websites, resources, and people for the 
 22. https://ilkaytobello.itch.io/inventory-items
 
 
-### Music:
+### Music and SFX:
 1. https://www.chosic.com/download-audio/60527/
 2. https://leohpaz.itch.io/minifantasy-dungeon-sfx-pack
 3. https://hydrogene.itch.io/high-quality-16-bit-music
