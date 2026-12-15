@@ -19,7 +19,7 @@ public class SealPickup : MonoBehaviour
         {
             if (Time.time >= nextMessage) // check if enough time has passed before showing message agan
             {nextMessage = Time.time+3f; // set next allowed message time to 3 secs
-                GameUI.Instance.ShowMessage( "The seal is buried under webs and spiders!");
+                GameUI.Instance.ShowMessage( "The seal is buried under spiders!");
             }
             return; 
         }

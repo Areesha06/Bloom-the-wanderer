@@ -13,7 +13,7 @@ public class PlayerShooter : MonoBehaviour
     {
         pc = GetComponent<PlayerController>(); // ok so here we get player contoller from same gameobject
         anim = GetComponent<PlayerAnimator>(); // same thing heree
-
+    }
     void Update()
     {
         Keyboard kb = Keyboard.current; // get curr keyboard so we can check if player is pressing ctrl
