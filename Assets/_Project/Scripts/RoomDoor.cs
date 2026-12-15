@@ -5,7 +5,7 @@ public class RoomDoor : Interactable
     public Transform destination; // this is where player will be appear when they enter door
     public bool setAsRespawnPoint = true; // so this decide if this door should also become our new respawn point
     public bool requiresRedShard = false; // this checks if player need a red shard to unlock this door
-    public string lockedMessage = "The door is locked."; // mesage we show when player doesnt have requred item
+    public bool requiresBlueShard = false; // this checks if player need a blue shard to unlock this door
     public string doorPrompt = "Press E to enter"; // interaction prompt that shows near door
 
     void Awake()
@@ -19,7 +19,11 @@ public class RoomDoor : Interactable
             return; 
         }
         if (requiresRedShard && Inventory.Instance.redShards <= 0) // check if dooor needs red shard and player doesnt have any
-        {ui.ShowMessage(lockedMessage); // show locked mesage to player
+        {ui.ShowMessage("Find the red shards first!"); // show locked mesage to player
+            return;
+        }
+        if (requiresBlueShard && Inventory.Instance.blueShards <= 0) // check if dooor needs blue shard and player doesnt have any
+        {ui.ShowMessage("Get the blue shards from the wizard!"); // show locked mesage to player
             return;
         }
         PlayerController pc = FindFirstObjectByType<PlayerController>(); // find player controler in our scene

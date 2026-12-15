@@ -60424,10 +60424,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -5235490873596138919, guid: ba83de2a185472149a3d06a20a48001c, type: 3}
       propertyPath: requiresRedShard
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -5235490873596138919, guid: ba83de2a185472149a3d06a20a48001c, type: 3}
       propertyPath: loadsAnotherScene
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -5235490873596138919, guid: ba83de2a185472149a3d06a20a48001c, type: 3}
+      propertyPath: requiresBlueShard
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3004740065472516259, guid: ba83de2a185472149a3d06a20a48001c, type: 3}
