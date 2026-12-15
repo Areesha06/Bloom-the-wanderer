@@ -1,4 +1,5 @@
-using UnityEngine; 
+using UnityEngine;
+using UnityEngine.SceneManagement; //to call new scene 
 using System.Collections.Generic; // ok so this is for using lists
 using System.Text; // this is to build inventry text
 
@@ -49,5 +50,24 @@ public class Inventory : MonoBehaviour
         for (int i = 0; i < clueTitles.Count; i++) // go thru all collected clues
             sb.AppendLine("\n<b>" + clueTitles[i] + "</b>\n" + clueBodies[i]); // add each clue title and its body to invntory text
         return sb.ToString(); // convert content into one string and retun it
+    }
+
+    public bool HasAllShards() // check if all rose shards are collected
+    {
+        return redShards >= 2 &&
+            blueShards >= 2 &&
+            hasHeartShard == true;
+    }
+
+    public void CheckEnding() // check if player can go to ending level
+    {
+        if (HasAllShards())
+        {
+            SceneManager.LoadScene("EndingLevel");
+        }
+        else
+        {
+            Debug.Log("Some rose shards are still missing. Go back to collect all.");
+        }
     }
 }

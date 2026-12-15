@@ -18,7 +18,13 @@ public class HeartShard : MonoBehaviour
     {
         if (!collision.CompareTag("Player")) return; // only allow playr to collect this shard
         collision.gameObject.SendMessage("EquipHeartShard", SendMessageOptions.DontRequireReceiver); // send message to player to equip heart sharrd but dont give eror if method is mising
-        if (Inventory.Instance != null) Inventory.Instance.hasHeartShard = true; // if inventory exist mark heart shard as collected
+        if (Inventory.Instance != null)
+        {
+            Inventory.Instance.hasHeartShard = true; // if inventory exist mark heart shard as collected
+            Inventory.Instance.CheckEnding();
+        }
+        
+
         if (GameUI.Instance != null) GameUI.Instance.ShowMessage("You found Rose's heart shard!"); // show message when player collect shard
         AudioManager.PlaySfx(Sfx.Pickup); // play pickup sfx
         Destroy(gameObject); // remove shard
