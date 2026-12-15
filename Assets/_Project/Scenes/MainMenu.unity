@@ -670,11 +670,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: " \n\n\nCreated by\nAreesha Kashif, Alishbah Saleem, Anushah Rizvi\n\n\nCS
-    319: Introduction to Game Design and Development\nHabib University, Fall 2026\nInstructor:
-    Ms. Anisa Aisha\n\n\nArt\n[Character sprites: name, author, link]\n[Castle tileset:
-    name, author, link]\n[Backgrounds: name, author, link]\n\n\nMusic\n[Track name,
-    artist, link]\n\n\nSound effects\n[Source, link]"
+  m_text: " \n\n\nCreated by\nAreesha Kashif, Alishbah Saleem, Anushah Rizvi\n\n\nThis
+    game was developed as a part of our Introduction to Game Design and Development
+    course at Habib University, supervised by Ms. Anisa Aisha.\n\n\nArt, Music and
+    SFX credits are mentioned in our github\n[Track name, artist, link]\n\n\nSound
+    effects\n[Source, link]"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -701,8 +701,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20
-  m_fontSizeBase: 20
+  m_fontSize: 25
+  m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2800,6 +2800,14 @@ PrefabInstance:
     - target: {fileID: 5982465206342700775, guid: 3f038878dc4b3e54a8f694e90d9ae0cb, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6116235086098026742, guid: 3f038878dc4b3e54a8f694e90d9ae0cb, type: 3}
+      propertyPath: m_fontSize
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 6116235086098026742, guid: 3f038878dc4b3e54a8f694e90d9ae0cb, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 25
       objectReference: {fileID: 0}
     - target: {fileID: 6305464833420501443, guid: 3f038878dc4b3e54a8f694e90d9ae0cb, type: 3}
       propertyPath: m_Type
