@@ -108910,6 +108910,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 795686717}
     - target: {fileID: -5235490873596138919, guid: ba83de2a185472149a3d06a20a48001c, type: 3}
+      propertyPath: lockedMessage
+      value: Get the blue shards from the wizard!
+      objectReference: {fileID: 0}
+    - target: {fileID: -5235490873596138919, guid: ba83de2a185472149a3d06a20a48001c, type: 3}
+      propertyPath: requiresRedShard
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -5235490873596138919, guid: ba83de2a185472149a3d06a20a48001c, type: 3}
       propertyPath: loadsAnotherScene
       value: 0
       objectReference: {fileID: 0}

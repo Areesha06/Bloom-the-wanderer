@@ -97,8 +97,8 @@ public class Chest : Interactable
                 sr.color = openedColor; // change chest color to show that its opened
             }
 
-            Inventory.Instance.redShards++; // add one red shard to player inventory
-            GameUI.Instance.ShowMessage( "The chest opened! Red shard collected!");
+            Inventory.Instance.redShards+=3; // add 3 red shard to player inventory
+            GameUI.Instance.ShowMessage( "The chest opened! Red shards collected!");
             Close(); // clos code panel
         }
         else // e;se if entered code is incorrectt

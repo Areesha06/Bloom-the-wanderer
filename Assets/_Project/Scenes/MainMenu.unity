@@ -673,8 +673,7 @@ MonoBehaviour:
   m_text: " \n\n\nCreated by\nAreesha Kashif, Alishbah Saleem, Anushah Rizvi\n\n\nThis
     game was developed as a part of our Introduction to Game Design and Development
     course at Habib University, supervised by Ms. Anisa Aisha.\n\n\nArt, Music and
-    SFX credits are mentioned in our github\n[Track name, artist, link]\n\n\nSound
-    effects\n[Source, link]"
+    SFX credits are mentioned in our github"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
